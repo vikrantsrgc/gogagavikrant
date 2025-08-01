@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+
+
+
+.card1 {
+    background-image: url('https://res.cloudinary.com/dss3deach/image/upload/v1753989556/Image_1_xtet16.jpg');
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+
+}
+
+.card2 {
+    background-image: url('https://res.cloudinary.com/dss3deach/image/upload/v1753989556/Image_2_eyzyya.jpg');
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.card3 {
+    background-image: url('https://res.cloudinary.com/dss3deach/image/upload/v1753991799/Image_3_p1leir.jpg');
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.card4 {
+    background-image: url('https://res.cloudinary.com/dss3deach/image/upload/v1753991799/Image_4_hpdw9l.jpg');
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.insights-container {
+    background-image: url('https://res.cloudinary.com/dss3deach/image/upload/v1753989556/Add_Poster_zerqmg.jpg');
+    background-size: cover;
+    padding: 20px;
+
+}
+
+.hero img {
+    max-width: 100%;
+    border-radius: 10px;
+    transform: scaleX(-1);
+
+}
